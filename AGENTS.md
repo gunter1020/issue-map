@@ -19,4 +19,4 @@
 - **分類與狀態標籤**：類別、triage 狀態與手動接手標籤對照見 `docs/agents/triage-labels.md`。
 - **開發流程**：指令、分支與合併、畫面規範與實機驗收見 `docs/agents/dev-workflow.md`。
 - **測試規範**：測試門檻、突變測試與測試分層見 `docs/agents/testing.md`。
-- **領域文件**：本專案為單一領域邊界，詞彙表與架構決定在根目錄的 `CONTEXT.md` 與 `docs/adr/`，取用方式見 `docs/agents/domain.md`。
+- **領域文件**：本專案為單一領域邊界，詞彙表與架構決定在根目錄的 `GLOSSARY.md` 與 `docs/adr/`，取用方式見 `docs/agents/domain.md`。
